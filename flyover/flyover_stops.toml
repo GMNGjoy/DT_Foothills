@@ -1,0 +1,97 @@
+# Workshop release flyover: the 9 camera stops behind the release shots in ../screenshots.
+# The build scripts read this file to rebuild the same opening flyover (as ride_key_add rows in the
+# site's recipe), so the shots can be taken again from the same angles.
+#
+# pos  = camera position [x, y, z], in meters
+# look = the point the camera looks at [x, y, z]
+# fov  = field of view, degrees
+# hold = ticks the camera holds still at the stop; travel = ticks to fly on to the next stop
+# shot = the release screenshot taken at that stop (JPEG, quality 90, for the Workshop's 2 MB limit)
+# png  = the full-size PNG the JPEG was made from (kept in the dev repo; PNG numbers are the older order)
+# Stops are listed and flown in release order: the pit mine leads (chosen 2026-12-15).
+# pass = the generator pass the values were last set in (2026-12-15)
+
+source_site = "site_versions/bog_foothills2_v139"
+first_tick = 240
+fov = 55
+hold = 600
+travel = 700
+
+[[stop]]
+shot = "01_pit_mine_and_stepped_pools.jpg"
+png = "07_pit_mine_and_stepped_pools.png"
+name = "pit mine and stepped pools"
+pos = [40, 90, 75]
+look = [314, -14, -77]
+pass = "pass5"
+note = "The released shot had camera clipping painted out by hand afterwards. A fresh capture from this stop shows the clipping."
+
+[[stop]]
+shot = "02_red_mesa.jpg"
+png = "01_red_mesa.png"
+name = "red mesa"
+pos = [650, 150, -330]
+look = [830, 66, -470]
+pass = "pass1"
+
+[[stop]]
+shot = "03_blue_mesa.jpg"
+png = "02_blue_mesa.png"
+name = "blue mesa"
+pos = [510, 126.4, -530]
+look = [510, 97.4, -690]
+pass = "pass1"
+
+[[stop]]
+shot = "04_granite_hill.jpg"
+png = "03_granite_hill.png"
+name = "granite hill"
+pos = [540, 140, -150]
+look = [525, 82, -20]
+pass = "pass1"
+
+[[stop]]
+shot = "05_mire_lake.jpg"
+png = "04_mire_lake.png"
+name = "Mire Lake"
+pos = [325, 101.6, -295]
+look = [218, 32, -358]
+pass = "pass1"
+
+[[stop]]
+shot = "06_sell_point.jpg"
+png = "05_sell_point.png"
+name = "sell point"
+pos = [112, 98.4, -738]
+look = [46, 56.8, -799]
+pass = "pass1"
+
+[[stop]]
+shot = "07_start_location.jpg"
+png = "06_start_location.png"
+name = "start location from a distance"
+pos = [1040, 140, -170]
+look = [930, 72, -195]
+pass = "pass2"
+
+[[stop]]
+shot = "08_north_lake_hollow.jpg"
+png = "08_north_lake_hollow.png"
+name = "north lake hollow"
+pos = [447, 95, -830]
+look = [250, 35, -400]
+pass = "pass4"
+
+[[stop]]
+shot = "09_aquifer_river_downhill.jpg"
+png = "09_aquifer_river_downhill.png"
+name = "aquifer river downhill"
+pos = [950, 150, -843]
+look = [640, -100, -330]
+pass = "pass4"
+
+# After the last stop the camera flies back to the start and ends there (no hold, no shot).
+[end]
+name = "back to the start"
+pos = [992, 114.5, -128]
+look = [940, 79.1, -195]
